@@ -17,3 +17,8 @@ function speak(person: any) {
 }
 ```
 `:help a{`
+
+## Refactoring
+> Copy block and paste below
+
+> Call function call and auto wrap params in parens
