@@ -22,3 +22,6 @@ function speak(person: any) {
 > Copy block and paste below
 
 > Call function call and auto wrap params in parens
+
+## Editing
+> wrap text in quotes, parents, brackets
